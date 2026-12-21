@@ -3,8 +3,8 @@
 	<extension_code>teemip-macaddress-lookup</extension_code>
 	<company>TeemIp</company>
 	<author><![CDATA[Christophe Naud]]></author>
-	<label><![CDATA[TeemIp MAC Address Lookup]]></label>
-	<description><![CDATA[TeemIp extension to get vendors information on MAC addresses]]></description>
+	<label><![CDATA[teemIP MAC Address Lookup]]></label>
+	<description><![CDATA[teemIP extension to get vendors information on MAC addresses]]></description>
 	<version>3.2.1</version>
 	<release_date>2026-05-04</release_date>
 	<version_description><![CDATA[Enhancements from 3.2.0: See Wiki at https://wiki.teemip.net/doku.php?id=extensions:teemip-macaddress-lookup]]></version_description>
