@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<itop_design xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.0">
+<itop_design xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.2" load="strict"
+    xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/teemIP/teemip-core-ip-mgmt/refs/heads/master/teemip-framework/doc/design-3.2.xsd">
     <menus>
         <menu id="MACLookup" xsi:type="WebPageMenuNode" _delta="define">>
             <rank>30</rank>
